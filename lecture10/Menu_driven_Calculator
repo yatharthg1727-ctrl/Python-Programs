@@ -1,0 +1,32 @@
+while True:
+    print("1. Add")
+    print("2. Subtract")
+    print("3.Multiplication")
+    print("4.Division")
+    print("5.Exit")
+
+    n1 = int(input("Enter the number:"))
+    if (n1==1):
+        n1 = int(input("Enter the first number:"))
+        n2 = int(input("Enter the second number:"))
+        c= n1+n2
+        print("Sum:",c)
+    elif (n1==2):
+        n1 = int(input("Enter the first number:"))
+        n2 = int(input("Enter the second number:"))
+        c= n1-n2
+        print("Difference:",c)
+    elif (n1==3):
+        n1 = int(input("Enter the first number:"))
+        n2 = int(input("Enter the second number:"))
+        c= n1*n2
+        print("Product:",c)
+    elif (n1==4):
+        n1 = int(input("Enter the first number:"))
+        n2 = int(input("Enter the second number:"))
+        c= n1/n2
+        print("Quotient:",c)
+    elif (n1==5):
+        break
+    else:
+        print("invalid choice")
